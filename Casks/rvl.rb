@@ -4,12 +4,12 @@
 # It is written from that release's cargo-dist dist-manifest.json. Editing it
 # here is pointless: the next tag overwrites the file wholesale.
 cask "rvl" do
-  version "1.20.0"
+  version "1.21.0"
 
   on_macos do
     depends_on arch: :arm64
 
-    sha256 "7c851564ec7848a84b9a674393da16d31c3f7a79195cc1e83ec6c537e8f95137"
+    sha256 "65662577b6ba7111b4fc2dd7a074cfe9ad3c71c9128619aa584d9558b41fa923"
     url "https://github.com/revelara-ai/rvl-cli/releases/download/v#{version}/rvl-aarch64-apple-darwin.tar.xz"
     binary "rvl-aarch64-apple-darwin/rvl"
     binary "rvl-aarch64-apple-darwin/cindex"
@@ -19,7 +19,7 @@ cask "rvl" do
 
   on_linux do
     on_intel do
-      sha256 "0f4cd430bd0a32765a4902bffd94ed2bed0f3abe9debbfbc0551faaa5075b318"
+      sha256 "e57b819a2de714a4610eadb6d4415f1e32087323b3a24bf8d2e62a129d14e482"
       url "https://github.com/revelara-ai/rvl-cli/releases/download/v#{version}/rvl-x86_64-unknown-linux-gnu.tar.xz"
       binary "rvl-x86_64-unknown-linux-gnu/rvl"
       binary "rvl-x86_64-unknown-linux-gnu/cindex"
@@ -27,7 +27,7 @@ cask "rvl" do
       binary "rvl-x86_64-unknown-linux-gnu/rustindex"
     end
     on_arm do
-      sha256 "198f02d1d9aff5e96d582da05b9e7363bf5dcdd69c51d874316063f85bc46657"
+      sha256 "dc6134454fadd4bfd71e90d2075eb5bb2eb9b5858e24d264cbf6b0ff9c7a81b5"
       url "https://github.com/revelara-ai/rvl-cli/releases/download/v#{version}/rvl-aarch64-unknown-linux-gnu.tar.xz"
       binary "rvl-aarch64-unknown-linux-gnu/rvl"
       binary "rvl-aarch64-unknown-linux-gnu/cindex"
